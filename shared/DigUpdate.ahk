@@ -16,7 +16,7 @@
 
 ; An update checks this line in the downloaded copy (see CheckStagedVersion),
 ; so it keeps this form.
-global DIG_VERSION := "0.4.2"
+global DIG_VERSION := "0.4.3"
 global UPDATE_RELEASES_PAGE := "https://github.com/Larinkos/dig-macro-public/releases/latest"
 global UPDATE_RELEASE_API := "https://api.github.com/repos/Larinkos/dig-macro-public/releases/latest"
 global UPDATE_ZIP_NAME := "dig-macro.zip"
