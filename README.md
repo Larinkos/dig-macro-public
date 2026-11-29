@@ -93,7 +93,7 @@ or shovels make that moment longer. The macro learns it during the run from the
 first clicks that go unregistered; **Adapting** shows at the bottom right of the
 window while it does.
 The window's title shows the version. At start the macro checks the
-[releases page](https://github.com/Larinkos/releases-dm/releases); when a
+[releases page](https://github.com/Larinkos/dig-macro-public/releases); when a
 newer version is out, an **Update** button shows while the macro is stopped. It
 downloads that version, checks it, installs it over the macro's files (keeping
 `settings/` and `logs/`) and restarts; if the new version does not start, the
