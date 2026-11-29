@@ -1,0 +1,22 @@
+ruvector.db
+ruvector.db-*
+.swarm/
+.hive-mind/
+
+# local secrets + build output (never commit / never ship)
+.env
+bin/
+obj/
+
+# local runtime output
+*.bak
+*.log
+
+tools/dumps/
+logs/
+
+settings/area.json
+settings/dig.json
+
+# the previous version, kept by the in-app update
+update/
