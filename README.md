@@ -4,7 +4,7 @@ External macro for the Roblox experience **DIG**, written in **AutoHotkey v2**.
 It reads Roblox's memory to see the real state of the game instead of looking
 at pixels on screen.
 
-Based on [OpenMacro XTernal](https://github.com/anorexc/openmacro-xternal), a
+Based on [OpenMacro XTernal](https://github.com/termx3/OpenMacro-XTernal), a
 memory macro for Fisch, which the memory reader comes from. See
 [Licence](#licence).
 
